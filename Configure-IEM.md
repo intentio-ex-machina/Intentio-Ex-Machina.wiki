@@ -1,0 +1,8 @@
+Configuring IEM
+===============
+
+Since IEM is still in the early stages of development, there is no nice Settings app to configure it. The prebuilt images come with IEM already configured to use a default user firewall, but I'm sure at some point you'll want to make your own user firewall app and that requires reconfiguring IEM so it knows which service to connect to.
+
+IEM expects to see the file `uf.config` in its configuration directory (`/data/system/ifw` by default) if it should use a user firewall. If this file doesn't exist, then IEM will not use a user firewall and behave like the original Android intent firewall. The `uf.config` file should contain the full name of the service which IEM should bind to. For example, `com.example.myfirstfirewall/.FirewallService`. For those of you who are unfamiliar with short component names, the part before the slash is the package name and the part after is the class name of the service.
+
+Two words of caution when modifying `uf.config`. First, make sure that IEM has permission to read `uf.config`. You might need to `chmod 644` the config file and reboot the device if IEM was blocked from reading it. Second, since IEM is still in very early development, I recommend removing the `uf.config` file before installing, uninstalling, or updating your active user firewall app. This is to ensure that the install, uninstall, or update process doesn't do anything weird since it doesn't know about user firewalls. You can simply change the name of `uf.config` to disable the user firewall and then change it back to re-enable it.
