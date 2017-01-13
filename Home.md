@@ -1,8 +1,6 @@
 Intentio Ex Machina
 ===================
 
-![logo](img/logo.png)
-
 This is the main repository for the Intentio Ex Machina (IEM) project.
 
 About
