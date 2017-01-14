@@ -18,7 +18,7 @@ We propose _Intentio Ex Machina_ (IEM), an access control solution for Android i
 Papers
 ------
 
-Carter Yagemann and Wenliang Du. _Intentio Ex Machina: Android Intent Access Control via an Extensible Application Hook_. To appear in Proceedings of the 21st European Symposium on Research in Computer Security (ESORICS'16). Heraklion, Crete, Greece. September 26-30, 2016.
+Carter Yagemann and Wenliang Du. _Intentio Ex Machina: Android Intent Access Control via an Extensible Application Hook_. Appeared in Proceedings of the 21st European Symposium on Research in Computer Security (ESORICS'16). Heraklion, Crete, Greece. September 26-30, 2016.
 
 What does IEM mean?
 -------------------
